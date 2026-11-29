@@ -321,9 +321,9 @@ class Main:
         libusbDir = self.__clearPath("..\\3rdParty\\libusb-1.0.30")
         openCVPath = self.__clearPath("..\\3rdParty\\OpenCV5.1.0\\x64\\vc18\\lib")
         openCVBinDir = self.__clearPath("..\\3rdParty\\OpenCV5.1.0\\x64\\vc18\\bin")
-        qmakePath = self.__clearPath("..\\3rdParty\\Qt6.12.1\\6.12.1\\msvc2022_64\\bin")
-        qtBinDir = self.__clearPath("..\\3rdParty\\Qt6.12.1\\6.12.1\\msvc2022_64\\bin")
-        qtPrefixDir = self.__clearPath("..\\3rdParty\\Qt6.12.1\\6.12.1\\msvc2022_64")
+        qmakePath = self.__clearPath("..\\3rdParty\\Qt6.12.0\\6.12.0\\msvc2022_64\\bin")
+        qtBinDir = self.__clearPath("..\\3rdParty\\Qt6.12.0\\6.12.0\\msvc2022_64\\bin")
+        qtPrefixDir = self.__clearPath("..\\3rdParty\\Qt6.12.0\\6.12.0\\msvc2022_64")
         qtBuildVersion = "Qt6"
         pythonExecPath = self.__clearPath("..\\3rdParty\\Python")
         pythonPath = self.__clearPath("..\\3rdParty\\Python")

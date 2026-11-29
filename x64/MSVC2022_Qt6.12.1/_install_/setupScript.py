@@ -314,16 +314,16 @@ class Main:
         if self.config["cmake_dir"] and os.path.exists(self.config["cmake_dir"]):
             cmakePath = self.config["cmake_dir"]
         else:
-            cmakePath = self.__clearPath("..\\3rdParty\\CMake4.3.0\\bin\\cmake.exe")
+            cmakePath = self.__clearPath("..\\3rdParty\\CMake4.5.1\\bin\\cmake.exe")
             self.config["cmake_dir"] = cmakePath
             self.saveConfig()
 
-        libusbDir = self.__clearPath("..\\3rdParty\\libusb-1.0.27")
-        openCVPath = self.__clearPath("..\\3rdParty\\OpenCV4.11.0\\x64\\vc17\\lib")
-        openCVBinDir = self.__clearPath("..\\3rdParty\\OpenCV4.11.0\\x64\\vc17\\bin")
-        qmakePath = self.__clearPath("..\\3rdParty\\Qt6.9\\6.9.0\\msvc2022_64\\bin")
-        qtBinDir = self.__clearPath("..\\3rdParty\\Qt6.9\\6.9.0\\msvc2022_64\\bin")
-        qtPrefixDir = self.__clearPath("..\\3rdParty\\Qt6.9\\6.9.0\\msvc2022_64")
+        libusbDir = self.__clearPath("..\\3rdParty\\libusb-1.0.30")
+        openCVPath = self.__clearPath("..\\3rdParty\\OpenCV5.1.0\\x64\\vc18\\lib")
+        openCVBinDir = self.__clearPath("..\\3rdParty\\OpenCV5.1.0\\x64\\vc18\\bin")
+        qmakePath = self.__clearPath("..\\3rdParty\\Qt6.12.1\\6.12.1\\msvc2022_64\\bin")
+        qtBinDir = self.__clearPath("..\\3rdParty\\Qt6.12.1\\6.12.1\\msvc2022_64\\bin")
+        qtPrefixDir = self.__clearPath("..\\3rdParty\\Qt6.12.1\\6.12.1\\msvc2022_64")
         qtBuildVersion = "Qt6"
         pythonExecPath = self.__clearPath("..\\3rdParty\\Python")
         pythonPath = self.__clearPath("..\\3rdParty\\Python")
